@@ -3,7 +3,7 @@
 Welcome to the SwiftUISceneKitCoreMotionDemo wiki!
 
 ## This App
-This sample app is a bit more full-featured than [SceneKitSwiftUIAppDemo](https://github.com/jdhouse4/SceneKitSwiftUIAppDemo) that is a close reflection of Apple's Xcode SceneKit-based Game template. It employs separate subclasses of SCNScene and SCNSceneRenderer and integrates those into the SwiftUI SceneView implementation. And there is an implementation of a MotionManager to allow use of the device for orienting the cameras in realtime. Within the SCNSceneRendererDelegate implementation, there is what I hope is a simple, yet usable, enough example of using the RendererDelegate to pump in changes during the rendering loop. To keep things familiar, included is the same ship.scn scene that Apple includes in its Xcode SceneKit-based Game template.
+This sample app builds on the work I did on [SwiftUISceneKitDemo](https://github.com/jdhouse4/SwiftUISceneKitDemo) that is a close reflection of Apple's Xcode SceneKit-based Game template. But SwiftUISceneKitCoreMotionDemo is a bit more full-featured. SwiftUISceneKitCoreMotionDemo employs separate subclasses of SCNScene and SCNSceneRenderer and integrates those into the SwiftUI SceneView implementation. Within the SCNSceneRendererDelegate implementation, there is what I hope is a simple, yet usable, enough example of using the RendererDelegate to pump in changes during the rendering loop. There is an implementation of a MotionManager to allow use of the device for orienting the cameras in realtime. To keep things familiar, included is the same ship.scn scene that Apple includes in its Xcode SceneKit-based Game template.
 
 I hope you like it. And when you have suggestions about how I can fix the mistakes I'm sure I made, please email me.
 
